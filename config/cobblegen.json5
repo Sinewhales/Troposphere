@@ -1,0 +1,59 @@
+{
+	// CobbleGen Format Version, you can leave this alone for now. v2.0 is scheduled to be released in CobbleGen v6.0
+	"formatVersion": "1.0",
+	"cobbleGen": [
+		{
+			"id": "minecraft:cobblestone",
+			"weight": 100.0,
+			"minY": 0,
+		},
+		{
+			"id": "minecraft:cobbled_deepslate",
+			"weight": 100.0,
+			"maxY": 0,
+		},
+	],
+	"stoneGen": [
+		{
+			"id": "minecraft:stone",
+			"weight": 100.0,
+		},
+	],
+	"basaltGen": [
+		{
+			"id": "minecraft:basalt",
+			"weight": 100.0,
+		},
+	],
+	"customGen": {
+		"cobbleGen": {
+			"minecraft:obsidian": [
+				{
+					"id": "minecraft:andesite",
+					"weight": 100,
+				},
+				
+			],
+		},
+		"stoneGen": {
+			"minecraft:bedrock": [
+				{
+					"id": "minecraft:stone",
+					"weight": 40.0,
+				}
+			],
+		},
+		"basaltGen": {
+			"minecraft:bedrock": [
+			
+				{
+					"id": "minecraft:blackstone",
+					"weight": 100.0,
+					"excludedDimensions": [
+						"minecraft:overworld",
+					],
+				},
+			],
+		},
+	},
+}

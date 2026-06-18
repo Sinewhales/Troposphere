@@ -1,0 +1,15 @@
+
+{
+	"content": {
+
+		"sulfur": {
+			"type": "item",
+			"content": "minecraft:sulfur",
+			"amount": {
+				"min": 16,
+				"max": 16
+			},
+			"unitWorth": 50
+		}}
+
+}

@@ -1,0 +1,113 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1__create"
+	group: "56EC3DED0082DBEF"
+	id: "30BFCD5DDACC08DF"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "629C4F02D4B755D6"
+			size: 2.0d
+			tasks: [{
+				id: "74509E059A3FDCAB"
+				item: { count: 1, id: "minecraft:andesite" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			id: "192F7054CAC2B57E"
+			tasks: [{
+				id: "5F2C55DBB5FC161E"
+				item: { count: 1, id: "create:zinc_ingot" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"629C4F02D4B755D6"
+				"192F7054CAC2B57E"
+			]
+			id: "123AA32F7B690430"
+			tasks: [{
+				id: "3FCEC1EBBBA46CE7"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["123AA32F7B690430"]
+			id: "1044AF0B5E0AC45B"
+			tasks: [{
+				id: "2C4DBF995B234E82"
+				item: { count: 1, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7EC1E388DCD55A57"]
+			id: "5894779799A9E08B"
+			ignore_reward_blocking: true
+			size: 2.0d
+			tasks: [{
+				id: "41E5A301FCC8B765"
+				item: { count: 1, id: "create:blaze_burner" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3F7E6F3A44B3B427"]
+			id: "66E7F8C689B8931B"
+			tasks: [{
+				id: "55C17C62BC712F17"
+				item: { count: 1, id: "kubejs:pyrite_ingot" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			id: "3F7E6F3A44B3B427"
+			tasks: [{
+				id: "62BD5338D8BAA9F5"
+				item: { count: 1, id: "kubejs:raw_pyrite" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4E38191889209AC8"]
+			id: "7EC1E388DCD55A57"
+			tasks: [{
+				id: "232825853D86D344"
+				item: { count: 1, id: "friendsandfoes:wildfire_crown" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["66E7F8C689B8931B"]
+			id: "4E38191889209AC8"
+			tasks: [{
+				id: "7CEDE114C660A0AB"
+				item: { count: 1, id: "summoningrituals:altar" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.5d
+		}
+	]
+}

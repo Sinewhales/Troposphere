@@ -1,0 +1,34 @@
+WRN: Decree 'armorer' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'armorer' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'armorer' references these pools, which do not exist: [armorer_objs, _metal_objs, _all_objs, armorer_rews, _all_rews, _equip_rews]
+WRN: Decree 'butcher' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'butcher' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'butcher' references these pools, which do not exist: [butcher_objs, _all_objs, butcher_rews, _all_rews]
+WRN: Decree 'cleric' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'cleric' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'cleric' references these pools, which do not exist: [cleric_objs, _all_objs, cleric_rews, _all_rews]
+WRN: Decree 'farmer' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'farmer' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'farmer' references these pools, which do not exist: [farmer_objs, _all_objs, farmer_rews, _all_rews, _gardening_rews]
+WRN: Decree 'fisherman' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'fisherman' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'fisherman' references these pools, which do not exist: [fisherman_objs, _all_objs, fisherman_rews, _all_rews]
+WRN: Decree 'fletcher' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'fletcher' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'fletcher' references these pools, which do not exist: [fletcher_objs, _all_objs, fletcher_rews, _all_rews]
+WRN: Decree 'inventor' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'inventor' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'inventor' references these pools, which do not exist: [inventor_objs, _all_objs, inventor_rews, _all_rews]
+WRN: Decree 'leatherer' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'leatherer' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'leatherer' references these pools, which do not exist: [leatherer_objs, _all_objs, leatherer_rews, _all_rews]
+WRN: Decree 'librarian' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'librarian' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'librarian' references these pools, which do not exist: [librarian_objs, _all_objs, librarian_rews, _all_rews]
+WRN: Decree 'mapper' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'mapper' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'mapper' references these pools, which do not exist: [mapper_objs, _all_objs, mapper_rews, _all_rews]
+WRN: Decree 'shepherd' has no Objective Pools! This is probably a configuration error.
+WRN: Decree 'shepherd' has no Reward Pools! This is probably a configuration error.
+WRN: Decree 'shepherd' references these pools, which do not exist: [shepherd_objs, _all_objs, shepherd_rews, _all_rews]
+WRN: Decree 'toolsmith' references these pools, which do not exist: [explosivesrew]

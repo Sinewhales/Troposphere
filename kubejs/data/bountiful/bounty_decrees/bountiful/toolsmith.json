@@ -1,0 +1,9 @@
+{
+	"linkedProfessions": ["weaponsmith"],
+	"objectives": [
+		"explosives"
+	],
+	"rewards": [
+		"explosivesrew"
+	]
+}

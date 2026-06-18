@@ -1,0 +1,13 @@
+{
+    "content": {
+        "a_new_torch_obj": {
+            "type": "item",
+            "content": "minecraft:sulfur",
+            "amount": {
+                "min": 16,
+                "max": 16
+            },
+            "unitWorth": 100
+        }
+    }
+}

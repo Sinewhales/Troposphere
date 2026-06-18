@@ -1,0 +1,21 @@
+{
+	chapter.30BFCD5DDACC08DF.title: "1 - Create"
+	chapter_group.56EC3DED0082DBEF.title: "Progression"
+	quest.123AA32F7B690430.quest_desc: [
+		"Now that you've got Zinc and Andesite, blow them together to form some Andesite Alloy!"
+		""
+		"TNT is too expensive ? Why not try exploring to find Bombs or other forms of explosives, i've heard creepers and bounty boards are a good source for that..."
+	]
+	quest.192F7054CAC2B57E.quest_desc: ["Nothing changed, it still exists as it did."]
+	quest.629C4F02D4B755D6.quest_desc: [
+		"Andesite doesn't generate naturally in the world. "
+		"To obtain it you will need to create a cobblestone generator with an obsidian block below the spot where the cobblestone usually generates."
+		""
+		"You can also find some in Mineshaft chests or by trading with a mason villager."
+	]
+	quest.7EC1E388DCD55A57.quest_desc: [
+		"Summon a Wildfire and beat it to get its crown."
+		""
+		"Warning : It will always spawn as an Infernal Mob so be prepared !"
+	]
+}
