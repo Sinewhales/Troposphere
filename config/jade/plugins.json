@@ -84,5 +84,12 @@
   },
   "balm": {
     "jade": true
+  },
+  "functionalstorage": {
+    "armory": true,
+    "drawer": true
+  },
+  "custommachinery": {
+    "machine_component_provider": true
   }
 }

@@ -7,5 +7,8 @@ StartupEvents.registry('item', event => {
   event.create('low_carbonated_iron').displayName("Low-Carbon Iron Ingot")
   event.create('low_carbon_iron_sheet').displayName("Low-Carbon Iron Sheet")
   event.create('summon_doll').displayName("Summoning Doll")
-
+  event.create('champion_token').displayName("Champion Token")
+  event.create('redstone_soup').displayName("Redstone Soup")
+   event.create('inductive_mechanism').displayName("Inductive Mechanism")
+  event.create('incomplete_inductive_mechanism', 'create:sequenced_assembly').displayName("Incomplete Inductive Mechanism")
 })

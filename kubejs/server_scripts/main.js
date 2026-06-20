@@ -109,4 +109,15 @@ event.shaped(
   }
 )
 
+// Rose Quartz
+event.remove({ id: 'create:crafting/materials/rose_quartz' })
+event.shapeless(
+  Item.of('create:rose_quartz', 8), // arg 1: output
+  [
+    '8x minecraft:quartz',
+   'kubejs:redstone_soup'
+  ]
+)
+
+  event.recipes.create.filling('create:rose_quartz', [Fluid.of('kubejs:redstone_gas', 500), 'minecraft:quartz'])
 })

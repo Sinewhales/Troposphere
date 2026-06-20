@@ -1,0 +1,990 @@
+{
+  "config_version": "1.0.2",
+  "config_datetime": "2026-06-19_20-49-25",
+  "global": {
+    "disable_all_placed_features": false
+  },
+  "placed_features": [
+    {
+      "name": "minecraft:acacia"
+    },
+    {
+      "name": "minecraft:acacia_checked"
+    },
+    {
+      "name": "minecraft:amethyst_geode"
+    },
+    {
+      "name": "minecraft:bamboo"
+    },
+    {
+      "name": "minecraft:bamboo_light"
+    },
+    {
+      "name": "minecraft:bamboo_vegetation"
+    },
+    {
+      "name": "minecraft:basalt_blobs"
+    },
+    {
+      "name": "minecraft:basalt_pillar"
+    },
+    {
+      "name": "minecraft:birch_bees_0002"
+    },
+    {
+      "name": "minecraft:birch_bees_002"
+    },
+    {
+      "name": "minecraft:birch_checked"
+    },
+    {
+      "name": "minecraft:birch_tall"
+    },
+    {
+      "name": "minecraft:blackstone_blobs"
+    },
+    {
+      "name": "minecraft:blue_ice"
+    },
+    {
+      "name": "minecraft:brown_mushroom_nether"
+    },
+    {
+      "name": "minecraft:brown_mushroom_normal"
+    },
+    {
+      "name": "minecraft:brown_mushroom_old_growth"
+    },
+    {
+      "name": "minecraft:brown_mushroom_swamp"
+    },
+    {
+      "name": "minecraft:brown_mushroom_taiga"
+    },
+    {
+      "name": "minecraft:cactus_flower"
+    },
+    {
+      "name": "minecraft:cave_vines"
+    },
+    {
+      "name": "minecraft:cherry_bees_005"
+    },
+    {
+      "name": "minecraft:cherry_checked"
+    },
+    {
+      "name": "minecraft:chorus_plant"
+    },
+    {
+      "name": "minecraft:classic_vines_cave_feature"
+    },
+    {
+      "name": "minecraft:crimson_forest_vegetation"
+    },
+    {
+      "name": "minecraft:crimson_fungi"
+    },
+    {
+      "name": "minecraft:dark_forest_vegetation"
+    },
+    {
+      "name": "minecraft:dark_oak_checked"
+    },
+    {
+      "name": "minecraft:delta"
+    },
+    {
+      "name": "minecraft:desert_well"
+    },
+    {
+      "name": "minecraft:disk_clay"
+    },
+    {
+      "name": "minecraft:disk_grass"
+    },
+    {
+      "name": "minecraft:disk_gravel"
+    },
+    {
+      "name": "minecraft:disk_sand"
+    },
+    {
+      "name": "minecraft:dripstone_cluster"
+    },
+    {
+      "name": "minecraft:end_gateway_return"
+    },
+    {
+      "name": "minecraft:end_island_decorated"
+    },
+    {
+      "name": "minecraft:end_platform"
+    },
+    {
+      "name": "minecraft:end_spike"
+    },
+    {
+      "name": "minecraft:fallen_birch_tree"
+    },
+    {
+      "name": "minecraft:fallen_jungle_tree"
+    },
+    {
+      "name": "minecraft:fallen_oak_tree"
+    },
+    {
+      "name": "minecraft:fallen_spruce_tree"
+    },
+    {
+      "name": "minecraft:fallen_super_birch_tree"
+    },
+    {
+      "name": "minecraft:fancy_oak_bees"
+    },
+    {
+      "name": "minecraft:fancy_oak_bees_0002"
+    },
+    {
+      "name": "minecraft:fancy_oak_bees_002"
+    },
+    {
+      "name": "minecraft:fancy_oak_checked"
+    },
+    {
+      "name": "minecraft:flower_cherry"
+    },
+    {
+      "name": "minecraft:flower_default"
+    },
+    {
+      "name": "minecraft:flower_flower_forest"
+    },
+    {
+      "name": "minecraft:flower_forest_flowers"
+    },
+    {
+      "name": "minecraft:flower_meadow"
+    },
+    {
+      "name": "minecraft:flower_pale_garden"
+    },
+    {
+      "name": "minecraft:flower_plain"
+    },
+    {
+      "name": "minecraft:flower_plains"
+    },
+    {
+      "name": "minecraft:flower_swamp"
+    },
+    {
+      "name": "minecraft:flower_warm"
+    },
+    {
+      "name": "minecraft:forest_flowers"
+    },
+    {
+      "name": "minecraft:forest_rock"
+    },
+    {
+      "name": "minecraft:fossil_lower"
+    },
+    {
+      "name": "minecraft:fossil_upper"
+    },
+    {
+      "name": "minecraft:freeze_top_layer"
+    },
+    {
+      "name": "minecraft:glow_lichen"
+    },
+    {
+      "name": "minecraft:glowstone"
+    },
+    {
+      "name": "minecraft:glowstone_extra"
+    },
+    {
+      "name": "minecraft:grass_bonemeal"
+    },
+    {
+      "name": "minecraft:ice_patch"
+    },
+    {
+      "name": "minecraft:ice_spike"
+    },
+    {
+      "name": "minecraft:iceberg_blue"
+    },
+    {
+      "name": "minecraft:iceberg_packed"
+    },
+    {
+      "name": "minecraft:jungle_bush"
+    },
+    {
+      "name": "minecraft:jungle_tree"
+    },
+    {
+      "name": "minecraft:kelp_cold"
+    },
+    {
+      "name": "minecraft:kelp_warm"
+    },
+    {
+      "name": "minecraft:lake_lava_surface"
+    },
+    {
+      "name": "minecraft:lake_lava_underground"
+    },
+    {
+      "name": "minecraft:large_basalt_columns"
+    },
+    {
+      "name": "minecraft:large_dripstone"
+    },
+    {
+      "name": "minecraft:leaf_litter"
+    },
+    {
+      "name": "minecraft:lush_caves_ceiling_vegetation"
+    },
+    {
+      "name": "minecraft:lush_caves_clay"
+    },
+    {
+      "name": "minecraft:lush_caves_vegetation"
+    },
+    {
+      "name": "minecraft:mangrove_checked"
+    },
+    {
+      "name": "minecraft:mega_jungle_tree_checked"
+    },
+    {
+      "name": "minecraft:mega_pine_checked"
+    },
+    {
+      "name": "minecraft:mega_spruce_checked"
+    },
+    {
+      "name": "minecraft:monster_room"
+    },
+    {
+      "name": "minecraft:monster_room_deep"
+    },
+    {
+      "name": "minecraft:mushroom_island_vegetation"
+    },
+    {
+      "name": "minecraft:nether_sprouts"
+    },
+    {
+      "name": "minecraft:oak"
+    },
+    {
+      "name": "minecraft:oak_bees_0002"
+    },
+    {
+      "name": "minecraft:oak_bees_002"
+    },
+    {
+      "name": "minecraft:oak_checked"
+    },
+    {
+      "name": "minecraft:ore_ancient_debris_large"
+    },
+    {
+      "name": "minecraft:ore_andesite_lower"
+    },
+    {
+      "name": "minecraft:ore_andesite_upper"
+    },
+    {
+      "name": "minecraft:ore_blackstone"
+    },
+    {
+      "name": "minecraft:ore_clay"
+    },
+    {
+      "name": "minecraft:ore_coal_lower"
+    },
+    {
+      "name": "minecraft:ore_coal_upper"
+    },
+    {
+      "name": "minecraft:ore_copper"
+    },
+    {
+      "name": "minecraft:ore_copper_large"
+    },
+    {
+      "name": "minecraft:ore_debris_small"
+    },
+    {
+      "name": "minecraft:ore_diamond"
+    },
+    {
+      "name": "minecraft:ore_diamond_buried"
+    },
+    {
+      "name": "minecraft:ore_diamond_large"
+    },
+    {
+      "name": "minecraft:ore_diamond_medium"
+    },
+    {
+      "name": "minecraft:ore_diorite_lower"
+    },
+    {
+      "name": "minecraft:ore_diorite_upper"
+    },
+    {
+      "name": "minecraft:ore_dirt"
+    },
+    {
+      "name": "minecraft:ore_emerald"
+    },
+    {
+      "name": "minecraft:ore_gold"
+    },
+    {
+      "name": "minecraft:ore_gold_deltas"
+    },
+    {
+      "name": "minecraft:ore_gold_extra"
+    },
+    {
+      "name": "minecraft:ore_gold_lower"
+    },
+    {
+      "name": "minecraft:ore_gold_nether"
+    },
+    {
+      "name": "minecraft:ore_granite_lower"
+    },
+    {
+      "name": "minecraft:ore_granite_upper"
+    },
+    {
+      "name": "minecraft:ore_gravel"
+    },
+    {
+      "name": "minecraft:ore_gravel_nether"
+    },
+    {
+      "name": "minecraft:ore_infested"
+    },
+    {
+      "name": "minecraft:ore_iron_middle"
+    },
+    {
+      "name": "minecraft:ore_iron_small"
+    },
+    {
+      "name": "minecraft:ore_iron_upper"
+    },
+    {
+      "name": "minecraft:ore_lapis"
+    },
+    {
+      "name": "minecraft:ore_lapis_buried"
+    },
+    {
+      "name": "minecraft:ore_magma"
+    },
+    {
+      "name": "minecraft:ore_quartz_deltas"
+    },
+    {
+      "name": "minecraft:ore_quartz_nether"
+    },
+    {
+      "name": "minecraft:ore_redstone"
+    },
+    {
+      "name": "minecraft:ore_redstone_lower"
+    },
+    {
+      "name": "minecraft:ore_soul_sand"
+    },
+    {
+      "name": "minecraft:ore_tuff"
+    },
+    {
+      "name": "minecraft:pale_garden_flowers"
+    },
+    {
+      "name": "minecraft:pale_garden_vegetation"
+    },
+    {
+      "name": "minecraft:pale_moss_patch"
+    },
+    {
+      "name": "minecraft:pale_oak_checked"
+    },
+    {
+      "name": "minecraft:pale_oak_creaking_checked"
+    },
+    {
+      "name": "minecraft:patch_berry_bush"
+    },
+    {
+      "name": "minecraft:patch_berry_common"
+    },
+    {
+      "name": "minecraft:patch_berry_rare"
+    },
+    {
+      "name": "minecraft:patch_bush"
+    },
+    {
+      "name": "minecraft:patch_cactus"
+    },
+    {
+      "name": "minecraft:patch_cactus_decorated"
+    },
+    {
+      "name": "minecraft:patch_cactus_desert"
+    },
+    {
+      "name": "minecraft:patch_crimson_roots"
+    },
+    {
+      "name": "minecraft:patch_dead_bush"
+    },
+    {
+      "name": "minecraft:patch_dead_bush_2"
+    },
+    {
+      "name": "minecraft:patch_dead_bush_badlands"
+    },
+    {
+      "name": "minecraft:patch_dry_grass_badlands"
+    },
+    {
+      "name": "minecraft:patch_dry_grass_desert"
+    },
+    {
+      "name": "minecraft:patch_fire"
+    },
+    {
+      "name": "minecraft:patch_firefly_bush_near_water"
+    },
+    {
+      "name": "minecraft:patch_firefly_bush_near_water_swamp"
+    },
+    {
+      "name": "minecraft:patch_firefly_bush_swamp"
+    },
+    {
+      "name": "minecraft:patch_grass_badlands"
+    },
+    {
+      "name": "minecraft:patch_grass_forest"
+    },
+    {
+      "name": "minecraft:patch_grass_jungle"
+    },
+    {
+      "name": "minecraft:patch_grass_normal"
+    },
+    {
+      "name": "minecraft:patch_grass_plain"
+    },
+    {
+      "name": "minecraft:patch_grass_savanna"
+    },
+    {
+      "name": "minecraft:patch_grass_taiga"
+    },
+    {
+      "name": "minecraft:patch_grass_taiga_2"
+    },
+    {
+      "name": "minecraft:patch_large_fern"
+    },
+    {
+      "name": "minecraft:patch_leaf_litter"
+    },
+    {
+      "name": "minecraft:patch_melon"
+    },
+    {
+      "name": "minecraft:patch_melon_sparse"
+    },
+    {
+      "name": "minecraft:patch_pumpkin"
+    },
+    {
+      "name": "minecraft:patch_soul_fire"
+    },
+    {
+      "name": "minecraft:patch_sugar_cane"
+    },
+    {
+      "name": "minecraft:patch_sugar_cane_badlands"
+    },
+    {
+      "name": "minecraft:patch_sugar_cane_desert"
+    },
+    {
+      "name": "minecraft:patch_sugar_cane_swamp"
+    },
+    {
+      "name": "minecraft:patch_sunflower"
+    },
+    {
+      "name": "minecraft:patch_taiga_grass"
+    },
+    {
+      "name": "minecraft:patch_tall_grass"
+    },
+    {
+      "name": "minecraft:patch_tall_grass_2"
+    },
+    {
+      "name": "minecraft:patch_waterlily"
+    },
+    {
+      "name": "minecraft:pile_hay"
+    },
+    {
+      "name": "minecraft:pile_ice"
+    },
+    {
+      "name": "minecraft:pile_melon"
+    },
+    {
+      "name": "minecraft:pile_pumpkin"
+    },
+    {
+      "name": "minecraft:pile_snow"
+    },
+    {
+      "name": "minecraft:pine"
+    },
+    {
+      "name": "minecraft:pine_checked"
+    },
+    {
+      "name": "minecraft:pine_on_snow"
+    },
+    {
+      "name": "minecraft:placed_fallen_birch_tree"
+    },
+    {
+      "name": "minecraft:placed_fallen_jungle_tree"
+    },
+    {
+      "name": "minecraft:placed_fallen_oak_tree"
+    },
+    {
+      "name": "minecraft:placed_fallen_spruce_tree"
+    },
+    {
+      "name": "minecraft:placed_fallen_super_birch_tree"
+    },
+    {
+      "name": "minecraft:placed_rare_fallen_birch_tree"
+    },
+    {
+      "name": "minecraft:placed_rare_fallen_spruce_tree"
+    },
+    {
+      "name": "minecraft:pointed_dripstone"
+    },
+    {
+      "name": "minecraft:red_mushroom_nether"
+    },
+    {
+      "name": "minecraft:red_mushroom_normal"
+    },
+    {
+      "name": "minecraft:red_mushroom_old_growth"
+    },
+    {
+      "name": "minecraft:red_mushroom_swamp"
+    },
+    {
+      "name": "minecraft:red_mushroom_taiga"
+    },
+    {
+      "name": "minecraft:rooted_azalea_tree"
+    },
+    {
+      "name": "minecraft:rooted_sulfur_spring"
+    },
+    {
+      "name": "minecraft:sculk_patch_ancient_city"
+    },
+    {
+      "name": "minecraft:sculk_patch_deep_dark"
+    },
+    {
+      "name": "minecraft:sculk_vein"
+    },
+    {
+      "name": "minecraft:sea_pickle"
+    },
+    {
+      "name": "minecraft:seagrass_cold"
+    },
+    {
+      "name": "minecraft:seagrass_deep"
+    },
+    {
+      "name": "minecraft:seagrass_deep_cold"
+    },
+    {
+      "name": "minecraft:seagrass_deep_warm"
+    },
+    {
+      "name": "minecraft:seagrass_normal"
+    },
+    {
+      "name": "minecraft:seagrass_river"
+    },
+    {
+      "name": "minecraft:seagrass_simple"
+    },
+    {
+      "name": "minecraft:seagrass_swamp"
+    },
+    {
+      "name": "minecraft:seagrass_warm"
+    },
+    {
+      "name": "minecraft:small_basalt_columns"
+    },
+    {
+      "name": "minecraft:spore_blossom"
+    },
+    {
+      "name": "minecraft:spring_closed"
+    },
+    {
+      "name": "minecraft:spring_closed_double"
+    },
+    {
+      "name": "minecraft:spring_delta"
+    },
+    {
+      "name": "minecraft:spring_lava"
+    },
+    {
+      "name": "minecraft:spring_lava_frozen"
+    },
+    {
+      "name": "minecraft:spring_open"
+    },
+    {
+      "name": "minecraft:spring_water"
+    },
+    {
+      "name": "minecraft:spruce"
+    },
+    {
+      "name": "minecraft:spruce_checked"
+    },
+    {
+      "name": "minecraft:spruce_on_snow"
+    },
+    {
+      "name": "minecraft:sulfur_pool"
+    },
+    {
+      "name": "minecraft:sulfur_spike"
+    },
+    {
+      "name": "minecraft:sulfur_spike_cluster"
+    },
+    {
+      "name": "minecraft:super_birch_bees"
+    },
+    {
+      "name": "minecraft:super_birch_bees_0002"
+    },
+    {
+      "name": "minecraft:tall_mangrove_checked"
+    },
+    {
+      "name": "minecraft:trees_badlands"
+    },
+    {
+      "name": "minecraft:trees_birch"
+    },
+    {
+      "name": "minecraft:trees_birch_and_oak"
+    },
+    {
+      "name": "minecraft:trees_cherry"
+    },
+    {
+      "name": "minecraft:trees_flower_forest"
+    },
+    {
+      "name": "minecraft:trees_grove"
+    },
+    {
+      "name": "minecraft:trees_jungle"
+    },
+    {
+      "name": "minecraft:trees_mangrove"
+    },
+    {
+      "name": "minecraft:trees_meadow"
+    },
+    {
+      "name": "minecraft:trees_old_growth_pine_taiga"
+    },
+    {
+      "name": "minecraft:trees_old_growth_spruce_taiga"
+    },
+    {
+      "name": "minecraft:trees_plains"
+    },
+    {
+      "name": "minecraft:trees_savanna"
+    },
+    {
+      "name": "minecraft:trees_snowy"
+    },
+    {
+      "name": "minecraft:trees_sparse_jungle"
+    },
+    {
+      "name": "minecraft:trees_swamp"
+    },
+    {
+      "name": "minecraft:trees_taiga"
+    },
+    {
+      "name": "minecraft:trees_water"
+    },
+    {
+      "name": "minecraft:trees_windswept_forest"
+    },
+    {
+      "name": "minecraft:trees_windswept_hills"
+    },
+    {
+      "name": "minecraft:trees_windswept_savanna"
+    },
+    {
+      "name": "minecraft:twisting_vines"
+    },
+    {
+      "name": "minecraft:underwater_magma"
+    },
+    {
+      "name": "minecraft:vines"
+    },
+    {
+      "name": "minecraft:void_start_platform"
+    },
+    {
+      "name": "minecraft:warm_ocean_vegetation"
+    },
+    {
+      "name": "minecraft:warped_forest_vegetation"
+    },
+    {
+      "name": "minecraft:warped_fungi"
+    },
+    {
+      "name": "minecraft:weeping_vines"
+    },
+    {
+      "name": "minecraft:wildflowers_birch_forest"
+    },
+    {
+      "name": "minecraft:wildflowers_meadow"
+    },
+    {
+      "name": "create:striated_ores_nether"
+    },
+    {
+      "name": "create:striated_ores_overworld"
+    },
+    {
+      "name": "create:zinc_ore"
+    },
+    {
+      "name": "farmersdelight:patch_brown_mushroom_colony"
+    },
+    {
+      "name": "farmersdelight:patch_red_mushroom_colony"
+    },
+    {
+      "name": "farmersdelight:patch_wild_beetroots"
+    },
+    {
+      "name": "farmersdelight:patch_wild_cabbages"
+    },
+    {
+      "name": "farmersdelight:patch_wild_carrots"
+    },
+    {
+      "name": "farmersdelight:patch_wild_onions"
+    },
+    {
+      "name": "farmersdelight:patch_wild_potatoes"
+    },
+    {
+      "name": "farmersdelight:patch_wild_rice"
+    },
+    {
+      "name": "farmersdelight:patch_wild_tomatoes"
+    },
+    {
+      "name": "friendsandfoes:buttercup_patch"
+    },
+    {
+      "name": "hexalia:begonia_placed"
+    },
+    {
+      "name": "hexalia:celestial_bloom_placed"
+    },
+    {
+      "name": "hexalia:chillberry_placed"
+    },
+    {
+      "name": "hexalia:cottonwood_placed"
+    },
+    {
+      "name": "hexalia:dahlia_placed"
+    },
+    {
+      "name": "hexalia:dark_oak_cocoon_placed"
+    },
+    {
+      "name": "hexalia:dreamshroom_placed"
+    },
+    {
+      "name": "hexalia:ghost_fern_placed"
+    },
+    {
+      "name": "hexalia:lavender_placed"
+    },
+    {
+      "name": "hexalia:lotus_flower_placed"
+    },
+    {
+      "name": "hexalia:nightshade_bush_placed"
+    },
+    {
+      "name": "hexalia:pale_mushroom_placed"
+    },
+    {
+      "name": "hexalia:saltsprout_placed"
+    },
+    {
+      "name": "hexalia:siren_kelp_placed"
+    },
+    {
+      "name": "hexalia:spirit_bloom_placed"
+    },
+    {
+      "name": "hexalia:wild_mandrake_placed"
+    },
+    {
+      "name": "hexalia:wild_sunfire_tomato_placed"
+    },
+    {
+      "name": "hexalia:willow_placed"
+    },
+    {
+      "name": "hexalia:witchweed_placed"
+    },
+    {
+      "name": "kubejs:rose_quartz"
+    },
+    {
+      "name": "quark:blue_blossom_placed"
+    },
+    {
+      "name": "quark:glow_shrooms"
+    },
+    {
+      "name": "quark:glow_shrooms_extras"
+    },
+    {
+      "name": "quark:lavender_blossom_placed"
+    },
+    {
+      "name": "quark:orange_blossom_placed"
+    },
+    {
+      "name": "quark:ore_lapis_extra"
+    },
+    {
+      "name": "quark:red_blossom_placed"
+    },
+    {
+      "name": "quark:yellow_blossom_placed"
+    },
+    {
+      "name": "rats:cheese_ore"
+    },
+    {
+      "name": "rats:large_ruins"
+    },
+    {
+      "name": "rats:marble_pile"
+    },
+    {
+      "name": "rats:oratchalcum_ore"
+    },
+    {
+      "name": "rats:ratglove_flowers"
+    },
+    {
+      "name": "rats:ratlantean_gem_ore"
+    },
+    {
+      "name": "rats:small_ruins"
+    },
+    {
+      "name": "reccomplex:legacy_canary_structure"
+    },
+    {
+      "name": "supplementaries:basalt_ash"
+    },
+    {
+      "name": "supplementaries:cave_urns"
+    },
+    {
+      "name": "supplementaries:ocean_barnacles"
+    },
+    {
+      "name": "supplementaries:road_sign"
+    },
+    {
+      "name": "supplementaries:shore_barnacles"
+    },
+    {
+      "name": "supplementaries:wild_flax"
+    },
+    {
+      "name": "waystones:blackstone_waystone"
+    },
+    {
+      "name": "waystones:deepslate_waystone"
+    },
+    {
+      "name": "waystones:end_stone_waystone"
+    },
+    {
+      "name": "waystones:mossy_waystone"
+    },
+    {
+      "name": "waystones:sandy_waystone"
+    },
+    {
+      "name": "waystones:waystone"
+    }
+  ]
+}

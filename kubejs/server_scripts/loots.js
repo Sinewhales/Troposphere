@@ -36,12 +36,28 @@ LootJS.lootTables(event => {
         .addEntry(LootEntry.of('kubejs:raw_pyrite').withWeight(10).setCount([1, 3]))
 
 })
+// Custom Blocks
+ LootJS.lootTables(event => {
+   event.getLootTable("kubejs:blocks/rose_quartz").removeItem('kubejs:rose_quartz')
+     event.getLootTable("kubejs:blocks/rose_quartz").firstPool().addEntry('create:rose_quartz')
+
+     })
+
 
 // Wild fire
 LootJS.lootTables(event => {
-    event.getLootTable("friendsandfoes:entities/wildfire").firstPool().removeItem('friendsandfoes:wildfire_crown_fragment')
+    event.getLootTable("friendsandfoes:entities/wildfire").removeItem('friendsandfoes:wildfire_crown_fragment')
     event.getLootTable("friendsandfoes:entities/wildfire").firstPool().addEntry('5x friendsandfoes:wildfire_crown_fragment')
+    })
+
+LootJS.lootTables(event => {
+    event.modifyEntityTables("friendsandfoes:wildfire").createPool(pool => {
+       pool.addEntry(
+            LootEntry.of('trofers:small_pillar[trofers:trophy="kubejs:wildfire"]'))
+    })
 })
+
+
 // Custom Loot Table for Nature Compass
 LootJS.lootTables(event => {
     event.create("lootjs:nature_compass").createPool(pool => {
@@ -50,4 +66,20 @@ LootJS.lootTables(event => {
             LootEntry.of('naturescompass:naturescompass').withWeight(3)
         )
     })
+
+    // Wildfire Trophy
+      event.create("lootjs:wildfire_trophy").createPool(pool => {
+        // Per default it will always be `#minecraft:on_random_loot` for `enchantWithLevels`
+        pool.addEntry(
+            LootEntry.of('trofers:small_pillar[trofers:trophy="kubejs:wildfire"]').withWeight(3)
+        )
+    })
+})
+
+
+LootJS.modifiers((event) => {
+    // Remove Hats from Entities drops
+	event.addTableModifier(LootType.ENTITY).removeLoot(/^simplehats:/)
+    event.addTableModifier(LootType.CHEST).removeLoot(/^simplehats:/)
+
 })
