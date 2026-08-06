@@ -1,0 +1,17 @@
+{
+    "type":  "vintageimprovements:laser_cutting",
+    "ingredients":  [
+                        {
+                            "item":  "create:polished_rose_quartz"
+                        }
+                    ],
+    "results":  [
+                    {
+                        "count":  1,
+                        "id":  "kubejs:exquisite_rose_quartz"
+                    }
+                ],
+    "energy":  2000,
+    "max_charge_rate":  50
+}
+

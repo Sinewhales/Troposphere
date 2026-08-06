@@ -1,0 +1,36 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2__applied_energistics_oritech"
+	group: "56EC3DED0082DBEF"
+	icon: {
+		id: "oritech:steel_ingot"
+	}
+	id: "42F61E74166BE4D7"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "090E81464400AD79"
+			tasks: [{
+				id: "3E946639A79B4B8F"
+				item: { count: 1, id: "kubejs:shimmer_bucket" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["090E81464400AD79"]
+			id: "183C6312D08AA4EB"
+			tasks: [{
+				id: "44003F065214D022"
+				item: { count: 1, id: "ars_nouveau:sourcestone" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+	]
+}

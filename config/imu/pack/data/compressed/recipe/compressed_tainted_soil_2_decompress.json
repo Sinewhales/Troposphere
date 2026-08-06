@@ -1,0 +1,5 @@
+{
+   "type": "minecraft:crafting_shapeless",
+   "ingredients": [{"item":"compressed:compressed_tainted_soil_2"}],
+   "result": {"id":"compressed:compressed_tainted_soil_1","count":9}
+}

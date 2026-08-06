@@ -1,0 +1,10 @@
+{
+  "values": {
+    "create:blaze_cake": {
+      "burn_time": 600
+    },
+    "hexalia:fire_node": {
+      "burn_time": 2400
+    }
+  }
+}

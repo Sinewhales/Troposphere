@@ -1,0 +1,16 @@
+{
+    "type":  "vintageimprovements:laser_cutting",
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:black_stained_glass_pane"
+                        }
+                    ],
+    "results":  [
+                    {
+                        "count":  1,
+                        "id":  "waterframes:frame"
+                    }
+                ],
+    "energy":  100,
+    "max_charge_rate":  50
+}

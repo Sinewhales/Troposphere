@@ -1,0 +1,83 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "useful_stuff"
+	group: "23A1759DF38CB595"
+	icon: {
+		id: "toolbelt:belt"
+	}
+	id: "011A02CBDF7C3CFD"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:blaze_burner"
+			}
+			id: "23F14A24AE61B58F"
+			size: 2.0d
+			tasks: [{
+				id: "6E192800E4A1F280"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["23F14A24AE61B58F"]
+			id: "3F639F27659A0486"
+			tasks: [{
+				id: "4D6811A279273AF8"
+				item: { count: 1, id: "paraglider:paraglider" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["23F14A24AE61B58F"]
+			id: "599F84C4163FF2BA"
+			tasks: [{
+				id: "5D5B7F2BE50E9C37"
+				item: { count: 1, id: "toolbelt:belt" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["23F14A24AE61B58F"]
+			id: "357E2C4C8C1E0AB5"
+			tasks: [{
+				id: "1063131ED80B7240"
+				item: { count: 1, id: "backpacked:backpack" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["23F14A24AE61B58F"]
+			id: "05A86C7D5E0F4EC0"
+			tasks: [{
+				id: "68E4471DF9320E2C"
+				item: { count: 1, id: "excessive_utilities:wooden_spike" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["05A86C7D5E0F4EC0"]
+			id: "7064076C56C62921"
+			tasks: [{
+				id: "02E3269D8585C9B1"
+				item: { count: 1, id: "excessive_utilities:stone_spike" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+	]
+}

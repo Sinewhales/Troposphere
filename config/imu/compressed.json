@@ -1,0 +1,9 @@
+{"maxCompressedTiers":9,"blocks": {
+  "minecraft:sand": "minecraft:block/sand",
+  "kubejs:tainted_soil": "kubejs:block/tainted_soil",
+  "minecraft:andesite": "minecraft:block/andesite",
+  "minecraft:cobblestone": "minecraft:block/cobblestone"
+}}
+
+
+

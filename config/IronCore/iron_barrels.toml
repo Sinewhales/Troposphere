@@ -1,0 +1,14 @@
+[items]
+	enableIronBarrel = true
+	enableObsidianBarrel = true
+
+[stats]
+	# Default: 6
+	# Range: 1 ~ 9
+	ironBarrelRows = 6
+	# Default: 9
+	# Range: 1 ~ 9
+	obsidianBarrelRows = 9
+
+[features]
+	enableBarrelAnimations = true

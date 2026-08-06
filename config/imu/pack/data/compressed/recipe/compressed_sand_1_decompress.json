@@ -1,0 +1,5 @@
+{
+   "type": "minecraft:crafting_shapeless",
+   "ingredients": [{"item":"compressed:compressed_sand_1"}],
+   "result": {"id":"minecraft:sand","count":9}
+}

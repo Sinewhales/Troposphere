@@ -23,5 +23,24 @@ ServerEvents.recipes(event => {
   ]
 })
 
+// Low Carbon Iron
+  event.custom({
+  "type": "create:compacting",
+  "heat_requirement": "lowheated",
+  "ingredients": [
+    {
+      "item": 'minecraft:iron_ingot'
+    },
+        {
+          "item": 'oritech:coal_dust'
+    }
+  ],
+  "results": [
+    {
+      "id": 'kubejs:low_carbonated_iron',
+      "count": 1
+    }
+  ]
+})
 
 })

@@ -1,0 +1,5 @@
+{
+   "type": "minecraft:crafting_shapeless",
+   "ingredients": [{"item":"compressed:compressed_andesite_1"}],
+   "result": {"id":"minecraft:andesite","count":9}
+}

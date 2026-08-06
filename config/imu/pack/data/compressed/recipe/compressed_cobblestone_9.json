@@ -1,0 +1,6 @@
+{
+   "type": "minecraft:crafting_shaped",
+   "pattern": ["###","###","###"],
+   "key": {"#":{"item":"compressed:compressed_cobblestone_8"}},
+   "result": {"id":"compressed:compressed_cobblestone_9"}
+}

@@ -1,0 +1,21 @@
+{
+  "colors": {
+    "accent": "#EDE746",
+    "base": "#606060"
+  },
+  "display": {
+    "scale": 0.75
+  },
+  "item": {
+    "id": "waterframes:tv"
+  },
+  "name": {
+    "color": "#EDE746",
+    "translate": "trophy.trofers.composed",
+    "with": [
+      {
+        "translate": "block.waterframes.tv"
+      }
+    ]
+  }
+}

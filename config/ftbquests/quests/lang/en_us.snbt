@@ -1,22 +1,66 @@
 {
+	chapter.011A02CBDF7C3CFD.title: "Useful Stuff"
 	chapter.30BFCD5DDACC08DF.title: "1 - Create"
+	chapter.42F61E74166BE4D7.title: "2 - Applied Energistics, Oritech"
+	chapter_group.23A1759DF38CB595.title: "Other"
 	chapter_group.56EC3DED0082DBEF.title: "Progression"
+	quest.01994BEAB4C48ECC.quest_desc: [
+		"Either cook some Iron Ingots on a Campfire or use the Low Heated Recipe to get Low-Carbon Iron."
+		""
+		"Both ways are automatable. "
+	]
 	quest.123AA32F7B690430.quest_desc: [
 		"Now that you've got Zinc and Andesite, blow them together to form some Andesite Alloy!"
 		""
 		"TNT is too expensive ? Why not try exploring to find Bombs or other forms of explosives, i've heard creepers and bounty boards are a good source for that..."
 	]
-	quest.192F7054CAC2B57E.quest_desc: ["Nothing changed, it still exists as it did."]
+	quest.160E33F0036E7C7B.quest_desc: [
+		"Compact that Tree Resin to make low quality plastic!"
+		""
+		"If you have progressed in the Magic Section of that chapter you might have found another way to do it..."
+	]
+	quest.16583F8F6C5F8758.quest_desc: [
+		"Through exploration you can attain Superheated heat without making the Dwarven Gas line. It will last shorter and is harder to automate but it's possible."
+		""
+		"Tip : You can search #superheated in EMI to see every item that gives Superheated heat."
+	]
+	quest.33D230D9463C896E.quest_desc: [
+		"Craft a tap then stick it on an Oak Tree and place a bucket under it, it will slowly produce Tree Resin. "
+		""
+		"This can be automated using Create Pumps."
+	]
+	quest.34668042977233DF.quest_desc: ["Trains have been downtiered to Copper Casing. You can start building train lines right now!"]
+	quest.36199AF2E509FA72.title: "Une télévision ?"
+	quest.38B7323776BD76CA.title: "Y'a pas que la tech dans la vie, y'a la magie aussi"
+	quest.3F7E6F3A44B3B427.quest_desc: ["Can only be obtained through Piglin Bartering."]
+	quest.448584374B96D34E.quest_desc: ["The Twilight Forest is inaccessible. You need to summon the Alpha Yeti with a ritual. Check the recipe of the spawn egg."]
+	quest.448584374B96D34E.title: "Alpha Yeti"
+	quest.5B781EC3BA4E3068.quest_desc: ["Can also be used on Blaze Burners to attain Superheated."]
+	quest.6231B29409EFB7D2.quest_desc: ["To make the Athame, You need an enchanting setup that provide at least 10 eterna (normal bookshelves are good for this). Then once your setup has enough, click on \"the runes reveals all (Infusion)\" to do enchantment crafting."]
 	quest.629C4F02D4B755D6.quest_desc: [
 		"Andesite doesn't generate naturally in the world. "
 		"To obtain it you will need to create a cobblestone generator with an obsidian block below the spot where the cobblestone usually generates."
 		""
 		"You can also find some in Mineshaft chests or by trading with a mason villager."
+		""
+		"Zinc is a common ore found in the Overworld."
 	]
+	quest.62C66D350ABE8661.quest_desc: [
+		"Multiple ways of obtaining it : "
+		"-Find it in the Nether as a cluster"
+		""
+		"- Craft it using Redstone Soup"
+		""
+		"- Make the Redstone Gas Chain once Blaze Burners are obtained"
+	]
+	quest.6A80F6D6E7DC2E3A.title: "Compact Piglin"
+	quest.6F27CDF0CFF4735C.quest_desc: ["Craft a Mechanical Mixer. It will allows you to create molten metals and alloys."]
+	quest.71DD7748C1E8ADE6.quest_desc: ["The Nether isn't strictly gated at this point but a lot of things to progress will be found there."]
 	quest.7491AA314F6E02FF.quest_desc: ["By using molten metals, you can now make Andesite Alloy without explosions and at a better rate !"]
 	quest.7EC1E388DCD55A57.quest_desc: [
 		"Summon a Wildfire and beat it to get its crown."
 		""
 		"Warning : It will always spawn as an Infernal Mob so be prepared !"
 	]
+	task.6E192800E4A1F280.title: "Chapter 1"
 }

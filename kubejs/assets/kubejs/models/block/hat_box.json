@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "kubejs:block/hat_box",
+    "side": "kubejs:block/hat_box",
+    "top": "kubejs:block/hat_box_sideb"
+  }
+}

@@ -2,5 +2,16 @@
   {
     "mob": "friendsandfoes:wildfire",
     "result": "deny"
+  },
+  {
+    "mob": "kubejs:soul_chicken",
+    "dimension": "minecraft:the_nether",
+    "biome": "minecraft:soul_sand_valley",
+    "result": "default"
+  },
+  {
+    "mob": "kubejs:soul_chicken",
+    "dimension": "minecraft:the_nether",
+    "result": "deny"
   }
 ]

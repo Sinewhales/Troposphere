@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "mob": ["kubejs:soul_chicken"],
+    "persecond": 0.5,
+    "attempts": 8,
+    "amount": {
+      "minimum": 2,
+      "maximum": 4
+    },
+    "conditions": {
+      "dimension": "minecraft:the_nether",
+      "mindist": 25,
+      "maxdist": 100,
+      "minheight": 15,
+      "maxheight": 200,
+      "maxthis": 100
+    }
+  }
+]

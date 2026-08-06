@@ -1,0 +1,5 @@
+{
+   "type": "minecraft:crafting_shapeless",
+   "ingredients": [{"item":"compressed:compressed_cobblestone_7"}],
+   "result": {"id":"compressed:compressed_cobblestone_6","count":9}
+}

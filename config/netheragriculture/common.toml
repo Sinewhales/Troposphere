@@ -1,0 +1,8 @@
+	[Overrides.LootModifiers]
+		piglinBarteringEnabled = true
+
+	[ModCompatibility.FarmersDelight]
+		fullRecipeIntegrationEnabled = true
+
+	[ModCompatibility.NethersDelight]
+		useOnlyBlackFurnace = true

@@ -1,0 +1,48 @@
+{
+  "profession": "morevillagers:hat_seller",
+  "levels": {
+    "1": [
+      {
+        "buy_a": {
+          "item": "numismatics:bevel",
+          "count": 8
+        },
+        "sell": "simplehats:hatbag_common",
+        "max_uses": 99999,
+        "xp": 2
+      }
+    ],
+ "2": [
+      {
+        "buy_a": {
+          "item": "numismatics:sprocket",
+          "count": 4
+        },
+        "sell": "simplehats:hatbag_uncommon",
+        "max_uses": 99999,
+        "xp": 2
+      }
+      ],
+  "3": [
+      {
+        "buy_a": {
+          "item": "numismatics:cog",
+          "count": 2
+        },
+        "sell": "simplehats:hatbag_rare",
+        "max_uses": 99999,
+        "xp": 2
+      }],
+      "4": [
+            {
+        "buy_a": {
+          "item": "numismatics:crown",
+          "count": 1
+        },
+        "sell": "simplehats:hatbag_epic",
+        "max_uses": 99999,
+        "xp": 2
+      }
+    ]
+  }
+}

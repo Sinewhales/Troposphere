@@ -1,0 +1,8 @@
+{
+  "namespace": "morevillagers",
+  "display_name": "Troposphere Villagers",
+  "description": "Handles custom villagers for the Troposphere modpack",
+  "version": "1.0.0",
+  "author": "Sine",
+  "creative_tab_icon": "minecraft:emerald"
+}
