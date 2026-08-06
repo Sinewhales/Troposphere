@@ -125,4 +125,13 @@ event.create('wood_casing')
     .requiresTool(false)
     .tagBlock("minecraft:mineable/axe")
 
+
+event.create('crushed_depthrock')
+    .displayName("Crushed Depthrock")
+    .soundType("sand")
+    .hardness(1)
+    .resistance(1)
+    .requiresTool(false)
+    .tagBlock("minecraft:mineable/shovel")
+
 })

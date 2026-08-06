@@ -28,4 +28,8 @@ event.custom({
     }
   ]
 })
+
+// create recipe
+event.recipes.create.mixing([Fluid.of('kubejs:shimmer', 1000)], [Fluid.of('undergarden:virulent_mix_source', 1000), Fluid.of('integrateddynamics:liquid_chorus', 1000)]).heated()
+
 })

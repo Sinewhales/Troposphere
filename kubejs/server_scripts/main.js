@@ -690,4 +690,59 @@ event.remove({ id: 'minecraft:ender_eye' })
 event.remove({ id: 'netherdepthsupgrade:ender_eye' })
 event.recipes.create.filling('minecraft:ender_eye', [Fluid.of('kubejs:molten_blazing_gold', 144), 'minecraft:ender_pearl'])
 
+// catalyst
+event.remove({ id: 'undergarden:catalyst' })
+event.custom({
+  "type": "hexalia:natures_ritual",
+  "ingredients": [
+    {
+      "item": 'netherdepthsupgrade:eyeball'
+    },
+    {
+      "item": 'netheragriculture:blazing_gold_ingot'
+    },
+    {
+      "item": 'netheragriculture:blazing_gold_ingot'
+    },
+        {
+      "item": 'netheragriculture:blazing_gold_ingot'
+    },
+            {
+      "item": 'netheragriculture:blazing_gold_ingot'
+    }
+  ],
+  "output": 'undergarden:catalyst'
+})
+
+// Sifters
+  event.remove({ type: 'createsifter:sifting' })
+      event.recipes.createsifter.sifting(
+      [
+        Output.of('undergarden:depthrock_pebble',0.6),
+        Output.of('undergarden:cloggrum_nugget',0.2),
+        Output.of('undergarden:forgotten_nugget',0.1),
+        Output.of('undergarden:ditchbulb',0.2),
+        Output.of('undergarden:twistytwig',0.6),
+      ],'kubejs:crushed_depthrock','createsifter:string_mesh')
+
+event.custom({
+  "type": "createdieselgenerators:bulk_fermenting",
+  "ingredients": [
+    {
+      "tag": 'c:jam_bottles'
+    },
+    {
+      "tag": "c:mushrooms"
+    }
+  ],
+  "processing_time": 400,
+  "results": [
+    {
+      "id": 'vintagedelight:vinegar_bottle'
+    },
+    {
+      "id": 'vintagedelight:organic_mash'
+    }
+  ]
+})
 })
