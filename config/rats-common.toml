@@ -4,7 +4,7 @@
 
 [Spawning]
 	#Percentage for every random tick to spawn a rat for a garbage pile.
-	# Default: 0.15000000596046448
+	# Default: 0.05000000074505806
 	# Range: 0.0 ~ 1.0
 	"Garbage Pile Spawn Chance" = 0.15000000596046448
 	#True if rats should spawn like monsters, meaning they will also despawn when get far away (this only applies to wild rats of course). False if they should only spawn once per world, like pigs and sheep.

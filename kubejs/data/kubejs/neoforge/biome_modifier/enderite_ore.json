@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_end",
+  "features": "kubejs:enderite_ore",
+  "step": "underground_ores"
+}

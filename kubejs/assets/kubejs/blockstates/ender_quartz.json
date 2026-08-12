@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "kubejs:block/ender_quartz",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "kubejs:block/ender_quartz",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "kubejs:block/ender_quartz",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "kubejs:block/ender_quartz",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "kubejs:block/ender_quartz"
+    },
+    "facing=west": {
+      "model": "kubejs:block/ender_quartz",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

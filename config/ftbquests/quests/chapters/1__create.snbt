@@ -827,5 +827,109 @@
 			x: 20.0d
 			y: -1.0d
 		}
+		{
+			dependencies: ["60B8C6014126CDA1"]
+			id: "6A5AAC26A81E2C55"
+			size: 2.0d
+			tasks: [{
+				id: "193DA0177C75A598"
+				item: { count: 1, id: "undergarden:catalyst" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["05EB3EA66049CDEF"]
+			id: "3164838D8654BB51"
+			tasks: [{
+				id: "7F6950950D48ED24"
+				item: { count: 1, id: "oritech:raw_nickel" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3164838D8654BB51"]
+			id: "097ADABD39AB98CE"
+			tasks: [{
+				id: "15DF7F75D1B7290F"
+				item: { count: 1, id: "create:crushed_raw_platinum" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["00848F23CE10B8EB"]
+			id: "0443500D20F1253E"
+			tasks: [{
+				id: "6F0123F24C04BA66"
+				item: { count: 1, id: "kubejs:ender_quartzitem" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"0443500D20F1253E"
+				"62190DC44283F447"
+			]
+			id: "076CE237F8D5451F"
+			tasks: [{
+				id: "650BB08BAE888421"
+				item: { count: 1, id: "kubejs:ender_tube" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["00848F23CE10B8EB"]
+			id: "62190DC44283F447"
+			tasks: [{
+				id: "38A73C266DB6A5C3"
+				item: { count: 1, id: "kubejs:enderite_ore" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["00848F23CE10B8EB"]
+			id: "078FCB3FD74C8BA2"
+			tasks: [{
+				id: "55834BAD9FC8FBBC"
+				item: { count: 1, id: "kubejs:levitite_clathrate" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["078FCB3FD74C8BA2"]
+			id: "11EF77133CE4ACB1"
+			tasks: [{
+				id: "4BFDACDAE235161B"
+				item: { count: 1, id: "aeronautics:levitite_blend_bucket" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["11EF77133CE4ACB1"]
+			id: "2808D8CD6D32621A"
+			size: 2.0d
+			tasks: [{
+				id: "501701BD5750817F"
+				item: { count: 1, id: "kubejs:advanced_precision_mechanism" }
+				type: "item"
+			}]
+			x: 23.535714285714292d
+			y: 3.767857142857146d
+		}
 	]
 }

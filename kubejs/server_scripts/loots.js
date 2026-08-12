@@ -21,6 +21,12 @@ LootJS.lootTables(event => {
     event.modifyEntityTables("minecraft:creeper").firstPool(pool => {
     pool.addEntry(LootEntry.of('supplementaries:bomb').randomChance(0.1).setCount([0, 1]))})
 
+    event.modifyEntityTables("twilightforest:yeti").firstPool(pool => {
+    pool.addEntry(LootEntry.of('twilightforest:ice_bomb').randomChance(0.3).setCount([0, 1]))})
+
+        event.modifyEntityTables("quark:foxhound").firstPool(pool => {
+    pool.addEntry(LootEntry.of('kubejs:tongue_of_dog').randomChance(0.4).setCount([0, 1]))})
+
         event
         .getLootTable("minecraft:chests/bastion_treasure")
         .firstPool()
@@ -52,11 +58,18 @@ LootJS.lootTables(event => {
    event.getLootTable("kubejs:blocks/rose_quartz").removeItem('kubejs:rose_quartz')
      event.getLootTable("kubejs:blocks/rose_quartz").firstPool().addEntry('create:rose_quartz')
 
+       event.getLootTable("kubejs:blocks/ender_quartz").removeItem('kubejs:ender_quartz')
+     event.getLootTable("kubejs:blocks/ender_quartz").firstPool().addEntry('kubejs:ender_quartzitem')
+
      event.getLootTable("kubejs:blocks/tainted_farmland").removeItem('kubejs:tainted_farmland')
      event.getLootTable("kubejs:blocks/tainted_farmland").firstPool().addEntry('kubejs:tainted_soil')
 
      event.getLootTable("kubejs:blocks/pyrite_ore").removeItem('kubejs:pyrite_ore')
      event.getLootTable("kubejs:blocks/pyrite_ore").firstPool().addEntry('kubejs:raw_pyrite')
+
+     event.getLootTable("kubejs:blocks/levitite_ore").removeItem('kubejs:levitite_ore')
+     event.getLootTable("kubejs:blocks/levitite_ore").firstPool().addEntry('kubejs:levitite_clathrate')
+
 
      })
 
@@ -65,6 +78,11 @@ LootJS.lootTables(event => {
 LootJS.lootTables(event => {
     event.getLootTable("friendsandfoes:entities/wildfire").removeItem('friendsandfoes:wildfire_crown_fragment')
     event.getLootTable("friendsandfoes:entities/wildfire").firstPool().addEntry('5x friendsandfoes:wildfire_crown_fragment')
+    
+    // Trials
+  event.getLootTable("minecraft:chests/trial_chambers/reward").firstPool().addEntry(LootEntry.of('create:brass_ingot').setCount([1, 5]))
+  event.getLootTable("hellish_trials:chests/nether_trial/nether_trial_vault_ominous").firstPool().addEntry(LootEntry.of('netheragriculture:blazing_gold_ingot').setCount([1, 3]))
+
     })
 
 LootJS.lootTables(event => {

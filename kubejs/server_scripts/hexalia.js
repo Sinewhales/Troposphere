@@ -108,6 +108,24 @@ event.custom({
   "count": 4
 })
 
+// Brass 
+event.custom({
+  "type": "hexalia:mortar_and_pestle",
+  "ingredients": [
+    {
+      "item": 'create:crushed_raw_copper'
+    },
+    {
+      "item": 'create:crushed_raw_zinc'
+    },
+    {
+      "item": 'hexalia:fire_node'
+    }
+  ],
+  "result": 'create:brass_ingot',
+  "count": 3
+})
+
 event.remove({ id: 'hexalia:debug_mortar_and_pestle' })
 
 // Alchemical Sulfur
@@ -407,25 +425,8 @@ event.custom({
   }
 })
 
-// Brass
-event.custom({
-  "type": "hexalia:small_cauldron",
-  "ingredients": [
-    {
-      "item": 'minecraft:copper_ingot'
-    },
-    {
-      "item": 'create:zinc_ingot'
-    },
-    {
-      "item": 'kubejs:instrumentum_shard'
-    }
-  ],
-  "result": {
-    "item": 'create:brass_ingot',
-    "count": 2
-  }
-})
+
+
 
 // Stabilized Enderpearl
 event.remove({ id: 'irregular_implements:stable_ender_pearl' })

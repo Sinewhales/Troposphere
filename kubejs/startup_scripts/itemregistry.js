@@ -23,6 +23,8 @@ StartupEvents.registry('item', event => {
   event.create('magic_dust').displayName("Magic Dust")
   event.create('alchemical_sulfur').displayName("Alchemical Sulfur")
   event.create('crushed_pyrite').displayName("Crushed Pyrite")
+  event.create('levitite_clathrate').displayName("Levitite Clathrate")
+  event.create('blazing_gold_sheet').displayName("Blazing Gold Sheet")
    event.create('gogonium').food(food => {
     food
       .nutrition(67)
@@ -49,4 +51,14 @@ StartupEvents.registry('item', event => {
    event.create('potion_of_inversion').displayName("Potion of Inversion").glow(true)
    event.create('flask_of_mutatron').displayName("Flask of Mutatron")
    event.create('polar_bear_hide').displayName("Polar Bear Hide")
+   event.create('flexible_finished_pcb').displayName("Finished Basic PCB")
+   event.create('flexible_empty_pcb').displayName("Empty Basic PCB")
+   event.create('flexible_substrate').displayName("Basic Quality Plastic")
+   event.create('flexible_unassembled_pcb').displayName("Basic Unassembled PCB")
+   event.create('polished_ender_quartz').displayName("Polished Ender Quartz")
+   event.create('ender_tube').displayName("Ender Tube")
+   event.create('ender_quartzitem').displayName("Ender Quartz")
+   event.create('ender_ingot_sheet').displayName("Ender Ingot Sheet")
+
+
 })

@@ -10,6 +10,16 @@ StartupEvents.registry('block', event => {
     .tagBlock("minecraft:needs_iron_tool")
     .lightLevel(0.8)
 
+  event.create('ender_quartz')
+    .defaultCutout()
+    .soundType("amethyst")
+    .hardness(2.5)
+    .resistance(1.0)
+    .requiresTool(true)
+    .tagBlock("minecraft:mineable/pickaxe")
+    .tagBlock("minecraft:needs_iron_tool")
+    .lightLevel(0.8)
+
 
 event.create('hat_box').displayName("Hat Box").hardness(-1)
 
@@ -23,6 +33,14 @@ event.create('tainted_soil').displayName("Tainted Soil")
    .tagBlock("minecraft:mineable/shovel")
 
 event.create('pyrite_ore').displayName("Pyrite Ore")
+  .soundType("netherrack")
+  .hardness(3)
+  .resistance(3)
+  .requiresTool(true)
+   .tagBlock("minecraft:mineable/pickaxe")
+    .tagBlock("minecraft:needs_iron_tool")
+
+event.create('levitite_ore').displayName("Levitite Ore")
   .soundType("netherrack")
   .hardness(3)
   .resistance(3)
@@ -116,6 +134,16 @@ event.create('pyrite_block')
     .requiresTool(true)
     .tagBlock("minecraft:mineable/pickaxe")
     .tagBlock("minecraft:needs_iron_tool")
+
+event.create('enderite_ore')
+    .displayName("Enderite Debris")
+    .soundType("ancient_debris")
+    .hardness(30)
+    .resistance(1200)
+    .requiresTool(true)
+    .tagBlock("minecraft:mineable/pickaxe")
+    .tagBlock("minecraft:needs_diamond_tool")
+
 
 event.create('wood_casing')
     .displayName("Wood Casing")

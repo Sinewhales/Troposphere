@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_end",
+  "features": "kubejs:ender_quartz",
+  "step": "underground_ores"
+}

@@ -1,0 +1,15 @@
+{
+    "type":  "vintageimprovements:hammering",
+    "hammer_blows":  1,
+    "ingredients":  [
+                        {
+                            "item":  "kubejs:flexible_unassembled_pcb"
+                        }
+                    ],
+    "results":  [
+                    {
+                        "id":  "kubejs:flexible_finished_pcb"
+                    }
+                ]
+}
+

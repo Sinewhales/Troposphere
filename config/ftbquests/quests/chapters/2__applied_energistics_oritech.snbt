@@ -32,5 +32,33 @@
 			x: 1.0d
 			y: 4.0d
 		}
+		{
+			dependencies: ["090E81464400AD79"]
+			id: "0ED51D475ED26D56"
+			tasks: [
+				{
+					id: "062F8B55575A89EA"
+					item: { count: 1, id: "ars_nouveau:blue_archwood_sapling" }
+					type: "item"
+				}
+				{
+					id: "1639457C8CA72263"
+					item: { count: 1, id: "ars_nouveau:red_archwood_sapling" }
+					type: "item"
+				}
+				{
+					id: "60FDEC1368D90662"
+					item: { count: 1, id: "ars_nouveau:purple_archwood_sapling" }
+					type: "item"
+				}
+				{
+					id: "698CE42670A0DC02"
+					item: { count: 1, id: "ars_nouveau:green_archwood_sapling" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.5d
+		}
 	]
 }

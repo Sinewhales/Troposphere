@@ -57,3 +57,17 @@ Recipe.type(Type.MAGE)
     .output(<item:kubejs:mundane_spectre_key>)
     .register("mage_sharpness_book");
 
+// ---------------------------------------------------------------------------
+// 7. ENGINEER -- shaped, secondary ingredients (consumed) + tool
+// ---------------------------------------------------------------------------
+Recipe.type(Type.ENGINEER)
+    .shaped([
+        [<item:minecraft:air>, <item:kubejs:polished_ender_quartz>,  <item:minecraft:air>],
+        [<item:minecraft:air>, <item:create:electron_tube>,  <item:minecraft:air>],
+	[<item:minecraft:air>, <item:kubejs:ender_ingot_sheet>,  <item:minecraft:air>]
+    ])
+    .tool(<item:createdieselgenerators:wire_cutters>, 1)
+.fluid(<fluid:aeronautics:levitite_blend> * 250)
+    .output(<item:kubejs:ender_tube> * 2)
+    .register("ender_tube");
+

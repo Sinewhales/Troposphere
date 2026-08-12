@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "undergarden:frosty_smogstem_forest",
+  "features": "kubejs:blue_blossom",
+  "step": "vegetal_decoration"
+}

@@ -74,6 +74,9 @@ event.shaped(
 
 event.campfireCooking('kubejs:low_carbonated_iron', 'minecraft:iron_ingot', 0.35, 600)
 event.recipes.create.pressing('kubejs:low_carbon_iron_sheet', 'kubejs:low_carbonated_iron')
+event.recipes.create.pressing('kubejs:blazing_gold_sheet', 'netheragriculture:blazing_gold_ingot')
+event.recipes.create.pressing('kubejs:ender_ingot_sheet', 'extendedcrafting:ender_ingot')
+
 
 // Remove waystone recipes
 event.remove({ mod: 'waystones' })
@@ -234,7 +237,7 @@ event.replaceInput(
       ]
     )
     .transitionalItem('kubejs:incomplete_inductive_mechanism') // Set the transitional item
-    .loops(3) // Set the number of loops
+    .loops(1) // Set the number of loops
 
 // Engineer Worktable
 event.shapeless(
@@ -745,4 +748,135 @@ event.custom({
     }
   ]
 })
+
+event.remove({ id: 'extendedcrafting:ender_ingot' })
+event.blasting('3x extendedcrafting:ender_nugget', 'kubejs:enderite_ore')
+
+event.remove({ id: 'minecraft:ender_chest' })
+event.shaped(
+  Item.of('minecraft:ender_chest', 2), // arg 1: output
+  [
+    'ABA',
+    'BCB', // arg 2: the shape (array of strings)
+    'ABA'
+  ],
+  {
+    A: 'minecraft:obsidian',
+    B: 'extendedcrafting:ender_ingot',  //arg 3: the mapping object
+    C: 'minecraft:ender_eye'
+  }
+)
+
+// Platinum
+event.custom({
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": 'oritech:raw_nickel'
+    }
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "id": 'create:crushed_raw_nickel'
+    },
+    {
+      "chance": 0.75,
+      "id": 'create:crushed_raw_nickel'
+    },
+    {
+      "chance": 0.35,
+      "id": 'create:crushed_raw_platinum'
+    },
+  ]
 })
+
+// Plastic
+event.recipes.createdieselgenerators
+    .distillation(
+      [
+        Fluid.of("kubejs:molten_plastic", 50)
+      ],
+      Fluid.of("createdieselgenerators:diesel", 100)
+    )
+    .processingTime(100)
+    .superheated();
+  
+    event.recipes.createdieselgenerators.casting(
+    'kubejs:flexible_substrate',
+    "createdieselgenerators:bar",
+    Fluid.of("kubejs:molten_plastic", 250)
+  );
+    event.recipes.create.sandpaper_polishing('kubejs:polished_ender_quartz', 'kubejs:ender_quartzitem')
+    event.shaped(
+  Item.of('kubejs:ender_tube', 1), // arg 1: output
+  [
+    ' A ',
+    ' B ', // arg 2: the shape (array of strings)
+    ' C '
+  ],
+  {
+    A: 'kubejs:polished_ender_quartz',
+    B: 'create:electron_tube',  //arg 3: the mapping object
+    C: 'kubejs:ender_ingot_sheet'
+  }
+)
+
+// PCB
+ event.recipes.create.sequenced_assembly(
+      // Outputs:
+      [
+        CreateItem.of('kubejs:flexible_unassembled_pcb', 0.13), // Main output, will appear in JEI as the result
+      ],
+      // Input:
+      'kubejs:flexible_empty_pcb', 
+      // Sequence:
+      [
+        event.recipes.create.deploying('kubejs:flexible_empty_pcb', ['kubejs:flexible_empty_pcb', 'kubejs:ender_tube',]),
+        event.recipes.create.deploying('kubejs:flexible_empty_pcb', ['kubejs:flexible_empty_pcb', 'vintageimprovements:platinum_wire',]),
+      ]
+    )
+    .transitionalItem('kubejs:flexible_empty_pcb') // Set the transitional item
+    .loops(1) // Set the number of loops
+
+  // Levitite
+  event.remove({ id: 'aeronautics:mixing/levitite_blend' })
+  event.recipes.create.mixing([Fluid.of('aeronautics:levitite_blend', 500)], [Fluid.of('kubejs:levitite_slurry', 500), '4x ae2:sky_dust', '2x create:brass_nugget']).superheated()
+
+  // Remove Frozen Cake for now
+  event.remove({ id: 'cmr:mixing/frozen_cake' })
+
+  // Advanced Precision Mechanism
+   event.recipes.create.sequenced_assembly(
+      // Outputs:
+      [
+        CreateItem.of('kubejs:advanced_precision_mechanism', 0.13), // Main output, will appear in JEI as the result
+      ],
+      // Input:
+      'create:precision_mechanism', 
+      // Sequence:
+      [
+        event.recipes.create.deploying('kubejs:incomplete_advanced_precision_mechanism', ['kubejs:incomplete_advanced_precision_mechanism', 'kubejs:blazing_gold_sheet',]),
+        event.recipes.create.deploying('kubejs:incomplete_advanced_precision_mechanism', ['kubejs:incomplete_advanced_precision_mechanism', 'kubejs:flexible_finished_pcb',]),
+        event.recipes.create.filling('kubejs:incomplete_advanced_precision_mechanism', ['kubejs:incomplete_advanced_precision_mechanism', Fluid.of("aeronautics:levitite_blend", 250),]),
+      ]
+    )
+    .transitionalItem('kubejs:incomplete_advanced_precision_mechanism') // Set the transitional item
+    .loops(1) // Set the number of loops
+
+  // Crystallarium
+  event.shaped(
+  Item.of('mbd2:crystalarium', 1), // arg 1: output
+  [
+    'ABA',
+    'CDC', // arg 2: the shape (array of strings)
+    'ABA'
+  ],
+  {
+    A: 'kubejs:pyrite_ingot',
+    B: 'hexalia:celestial_crystal',  //arg 3: the mapping object
+    C: 'kubejs:low_quality_plastic',
+    D: 'kubejs:wood_casing'
+  }
+)
+  })

@@ -1,0 +1,49 @@
+{
+  "config_version": "1.0.4",
+  "config_datetime": "2026-08-08_22-24-05",
+  "global": {
+    "disable_all_placed_features": false
+  },
+  "placed_features": [
+    {
+      "name": "bedrockores:overworld_coal",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_copper",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_diamond",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_emerald",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_gold",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_iron",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_lapis",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_redstone",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:ore_platinum",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:ore_platinum_end",
+      "is_disabled": true
+    }
+  ]
+}

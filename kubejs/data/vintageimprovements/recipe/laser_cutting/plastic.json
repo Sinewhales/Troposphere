@@ -1,0 +1,17 @@
+{
+    "type":  "vintageimprovements:laser_cutting",
+    "ingredients":  [
+                        {
+                            "item":  "kubejs:flexible_substrate"
+                        }
+                    ],
+    "results":  [
+                    {
+                        "count":  1,
+                        "id":  "kubejs:flexible_empty_pcb"
+                    }
+                ],
+    "energy":  2000,
+    "max_charge_rate":  50
+}
+

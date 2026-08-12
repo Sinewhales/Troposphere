@@ -31,6 +31,42 @@ event.custom({
     "heat_requirement":  "heated"
 })
 
+// Oil
+event.custom({
+    "type":  "vintageimprovements:pressurizing",
+    "ingredients":  [
+                        {
+                            "item":  'netherexp:fossil_fuel'
+                        }
+                    ],
+    "results":  [
+                    {
+                        "id":  "createdieselgenerators:crude_oil",
+                        "amount": 150
+                    }
+                ],
+    "processing_time":  400,
+    "heat_requirement":  "heated"
+})
+
+// Levitite Blend
+event.custom({
+    "type":  "vintageimprovements:pressurizing",
+    "ingredients":  [
+                        {
+                            "item":  'kubejs:levitite_clathrate'
+                        }
+                    ],
+    "results":  [
+                    {
+                        "id":  "kubejs:levitite_slurry",
+                        "amount": 1000
+                    }
+                ],
+    "processing_time":  400,
+    "heat_requirement":  "superheated"
+})
+
 // Dwarven Gas
 event.custom({
     "type":  "vintageimprovements:pressurizing",

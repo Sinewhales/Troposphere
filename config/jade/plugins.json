@@ -67,8 +67,8 @@
     "goggles.detailed": false,
     "placard": true
   },
-  "apothic_spawners": {
-    "spawner": true
+  "createsifter": {
+    "data": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -121,6 +121,9 @@
   "waystones": {
     "waystone": true
   },
+  "gravestone": {
+    "grave": true
+  },
   "rats": {
     "tamed_rat_info": true
   },
@@ -136,10 +139,6 @@
     "block": true,
     "entity": true,
     "entity_variant": true
-  },
-  "tombstone": {
-    "decorative_graves": true,
-    "player_graves": true
   },
   "oritech": {
     "machine_core_controller": true
@@ -183,6 +182,12 @@
   },
   "jadeaddons.lootr": {
     "info": true
+  },
+  "exnihilosequentia": {
+    "barrel": true,
+    "crucible": true,
+    "sieve": true,
+    "infesting_leaves": true
   },
   "toms_storage": {
     "inventory_hopper": true,

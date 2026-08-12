@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "undergarden:wigglewood_forest",
+  "features": "kubejs:red_blossom",
+  "step": "vegetal_decoration"
+}

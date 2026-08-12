@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "kubejs:block/enderite_ore_top",
+    "side": "kubejs:block/enderite_ore_side"
+  }
+}

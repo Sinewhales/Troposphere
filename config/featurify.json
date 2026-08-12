@@ -1,8 +1,105 @@
 {
-  "config_version": "1.0.2",
-  "config_datetime": "2026-06-19_20-16-48",
+  "config_version": "1.0.4",
+  "config_datetime": "2026-08-11_21-01-14",
   "global": {
     "disable_all_placed_features": false
   },
-  "placed_features": []
+  "placed_features": [
+    {
+      "name": "ars_nouveau:placed_blazing_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "ars_nouveau:placed_cascading_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "ars_nouveau:placed_dense_archwoods",
+      "is_disabled": true
+    },
+    {
+      "name": "ars_nouveau:placed_flourishing_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "ars_nouveau:placed_mixed_archwoods",
+      "is_disabled": true
+    },
+    {
+      "name": "ars_nouveau:placed_vexing_tree",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_coal",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_copper",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_diamond",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_emerald",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_gold",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_iron",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_lapis",
+      "is_disabled": true
+    },
+    {
+      "name": "bedrockores:overworld_redstone",
+      "is_disabled": true
+    },
+    {
+      "name": "iceandfire:silver_ore",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:oil_spring",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:oil_spring_desert",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:ore_nickel",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:ore_platinum",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:ore_platinum_end",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:resource_node_common",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:resource_node_other",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:resource_node_rare",
+      "is_disabled": true
+    },
+    {
+      "name": "oritech:uranium_patch",
+      "is_disabled": true
+    }
+  ]
 }

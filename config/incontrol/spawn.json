@@ -13,5 +13,10 @@
     "mob": "kubejs:soul_chicken",
     "dimension": "minecraft:the_nether",
     "result": "deny"
+  },
+{
+    "mob": "twilightforest:yeti",
+    "biome": ["undergarden:frostfields", "undergarden:frosty_smogstem_forest"],
+    "result": "default"
   }
 ]

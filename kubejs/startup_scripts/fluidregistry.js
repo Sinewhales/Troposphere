@@ -72,6 +72,14 @@ StartupEvents.registry('fluid', event => {
     .tint(0x06768d)
     .displayName('Awkward Fluid') 
 
+    event.create('molten_plastic', 'thin')
+    .tint(0x797979)
+    .displayName('Molten Plastic') 
+
+    event.create('levitite_slurry', 'thin')
+    .tint(0x346358)
+    .displayName('Levitite Slurry') 
+
     event.create('inversion_potion', 'thin')
     .tint(0x003747)
     .displayName('Fluid of Inversion').noBucket()

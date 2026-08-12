@@ -14,4 +14,8 @@ ItemEvents.modifyTooltips(event => {
   event.add(['hexalia:fire_node'], Text.gray('Gives 2 minutes of Superheated').italic())
   event.add(['friendsandfoes:wildfire_crown'], Text.white('Is not consumed during recipe.').italic())
   event.add(['twilightforest:alpha_yeti_trophy'], Text.white('Is not consumed during recipe.').italic())
+  event.add(['quark:blue_blossom_sapling'], Text.gray('Is found in Frosty Smogstem Forest biomes in the Undergarden.').italic())
+  event.add(['quark:yellow_blossom_sapling'], Text.gray('Is found in Dense Forest biomes in the Undergarden.').italic())
+  event.add(['quark:lavender_blossom_sapling'], Text.gray('Is found in Smogstem Forest biomes in the Undergarden.').italic())
+  event.add(['quark:red_blossom_sapling'], Text.gray('Is found in Wigglewood Forest biomes in the Undergarden.').italic())
 })
